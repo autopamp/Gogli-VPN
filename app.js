@@ -1,0 +1,1 @@
+document.getElementById("setupBtn").addEventListener("click",()=>{window.location.href="https://apps.apple.com/app/wireguard/id1441195209"});if("serviceWorker"in navigator){window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(()=>{}));}
